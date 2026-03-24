@@ -76,7 +76,7 @@ export default function App() {
   const [showWelcome, setShowWelcome] = useState(true);
 
   return (
-    <BrowserRouter basename="/Portfolio">
+    <BrowserRouter basename="/">
       <Routes>
         <Route
           path="/"

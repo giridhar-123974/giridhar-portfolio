@@ -75,15 +75,15 @@ function a11yProps(index) {
 const techStacks = [
   { icon: "https://cdn.worldvectorlogo.com/logos/python-5.svg", language: "Python" },
   { icon: "https://cdn.worldvectorlogo.com/logos/c-1.svg", language: "C" },
-  { icon: "https://cdn.worldvectorlogo.com/logos/c.svg", language: "C++" },
-  { icon: "https://cdn.worldvectorlogo.com/logos/logo-javascript.svg", language: "JavaScript" },
+  { icon: "/logo/cpp.svg", language: "C++" },
+  { icon: "/logo/javascript.svg", language: "JavaScript" },
   { icon: "/logo/reactjs.svg", language: "ReactJS" },
   { icon: "/logo/nodejs.svg", language: "Node JS" },
   { icon: "https://cdn.worldvectorlogo.com/logos/fastapi-1.svg", language: "FastAPI" },
   { icon: "https://cdn.worldvectorlogo.com/logos/flask.svg", language: "Flask" },
   { icon: "/logo/MongoDB.svg", language: "Mongo DB" },
   { icon: "https://cdn.worldvectorlogo.com/logos/postgresql.svg", language: "PostgreSQL" },
-  { icon: "https://cdn.worldvectorlogo.com/logos/mysql-6.svg", language: "MySQL" },
+  { icon: "/logo/sql.svg", language: "MySQL" },
   { icon: "/logo/tailwind.svg", language: "Tailwind" },
 ];
 
